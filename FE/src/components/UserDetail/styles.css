@@ -1,0 +1,33 @@
+.user-detail-card {
+  margin: 20px;
+  padding: 24px;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.user-detail-content {
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.user-detail-heading {
+  font-size: 2rem;
+  margin-bottm: 20px;
+  color: #1976d2;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.user-detail-text {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.user-detail-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  align-self: flex-start;
+}

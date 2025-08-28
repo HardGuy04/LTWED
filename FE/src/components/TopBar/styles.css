@@ -1,0 +1,20 @@
+.topbar-appBar {
+  background-color: #1976d2;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+.topbar-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-item: center;
+}
+
+.topbar-title {
+  font-weight: bold;
+}
+
+.topbar-context {
+  font-size: 1rem;
+}

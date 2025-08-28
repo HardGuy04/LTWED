@@ -1,0 +1,41 @@
+.user-photos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 20px;
+}
+
+.user-photo-card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-photo-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.user-photo-content {
+  padding: 16px;
+}
+
+.user-photo-comment {
+  margin-top: 10px;
+}
+
+.user-photo-comment-text {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.user-photo-comment-link {
+  font-weight: bold;
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.user-photo-comment-link:hover {
+  text-decoration: underline;
+}
